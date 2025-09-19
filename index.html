@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Online Calculator</title>
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container d-flex justify-content-center align-items-center vh-100">
+    <div class="calculator shadow-lg p-3 rounded-4">
+      <div class="screen mb-3">
+        <input type="text" id="result" class="form-control text-end" readonly>
+      </div>
+      <div class="buttons d-grid gap-2">
+        <!-- Row 1 -->
+        <div class="d-flex gap-2">
+          <button class="btn btn-danger flex-fill" onclick="clearScreen()">AC</button>
+          <button class="btn btn-warning flex-fill" onclick="appendValue('%')">%</button>
+          <button class="btn btn-warning flex-fill" onclick="square()">x²</button>
+          <button class="btn btn-primary flex-fill" onclick="appendValue('/')">÷</button>
+        </div>
+        <!-- Row 2 -->
+        <div class="d-flex gap-2">
+          <button class="btn btn-light flex-fill" onclick="appendValue('7')">7</button>
+          <button class="btn btn-light flex-fill" onclick="appendValue('8')">8</button>
+          <button class="btn btn-light flex-fill" onclick="appendValue('9')">9</button>
+          <button class="btn btn-primary flex-fill" onclick="appendValue('*')">×</button>
+        </div>
+        <!-- Row 3 -->
+        <div class="d-flex gap-2">
+          <button class="btn btn-light flex-fill" onclick="appendValue('4')">4</button>
+          <button class="btn btn-light flex-fill" onclick="appendValue('5')">5</button>
+          <button class="btn btn-light flex-fill" onclick="appendValue('6')">6</button>
+          <button class="btn btn-primary flex-fill" onclick="appendValue('-')">−</button>
+        </div>
+        <!-- Row 4 -->
+        <div class="d-flex gap-2">
+          <button class="btn btn-light flex-fill" onclick="appendValue('1')">1</button>
+          <button class="btn btn-light flex-fill" onclick="appendValue('2')">2</button>
+          <button class="btn btn-light flex-fill" onclick="appendValue('3')">3</button>
+          <button class="btn btn-primary flex-fill" onclick="appendValue('+')">+</button>
+        </div>
+        <!-- Row 5 -->
+        <div class="d-flex gap-2">
+          <button class="btn btn-light flex-fill" onclick="appendValue('0')">0</button>
+          <button class="btn btn-light flex-fill" onclick="appendValue('.')">.</button>
+          <button class="btn btn-success flex-fill" onclick="calculate()">=</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
